@@ -1,0 +1,35 @@
+{
+  "name": "youtube-playlist-mp3",
+  "version": "1.0.0",
+  "description": "Download entire YouTube playlists and convert videos to MP3 files",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "yt-playlist-mp3": "src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "download": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [
+    "youtube",
+    "playlist",
+    "mp3",
+    "downloader",
+    "audio",
+    "yt-dlp",
+    "ffmpeg"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {},
+  "preferGlobal": true
+}

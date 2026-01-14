@@ -1,0 +1,2 @@
+# This file ensures the downloads directory is tracked by git
+# while allowing all MP3 files to be ignored

@@ -1,0 +1,32 @@
+# Ignore dependencies
+node_modules/
+package-lock.json
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+.env
+
+# Ignore IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore downloads (but track the folder)
+downloads/*
+!downloads/.gitkeep
+
+# Build artifacts (if any)
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
